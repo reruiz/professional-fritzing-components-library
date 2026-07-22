@@ -1,0 +1,6 @@
+[1/1] Validating source-only component...
+OK: battery-12V5Ah: schematic aligned to a 0.1 in grid.
+OK: battery-12V5Ah: documentation part without PCB view, according to configuration.
+OK: battery-12V5Ah: 2 connectors and XML/SVG structure verified.
+
+Result: 0 error(s), 0 warning(s).

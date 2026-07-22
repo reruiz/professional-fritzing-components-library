@@ -51,19 +51,18 @@ After creating or modifying a component, add it to the main configuration file:
 library/library.json
 ```
 
-Set its entry to:
-
-```json
-"enabled": true
-```
-
 to include it in the complete library.
 
 Then, from the repository root directory, verify that Python is installed and run the build process:
 
 ```powershell
-python --version
 python scripts\build_all.py
+```
+
+Note: You can check if Python is installed first.
+
+```powershell
+python --version
 ```
 
 The process automatically performs the following tasks:

@@ -1,17 +1,17 @@
 {
   "id": "battery-12V5Ah",
   "category": "power",
-  "manufacturer": "Genérico",
-  "model": "Batería sellada 12 V 5 Ah",
-  "version": "1.0.3",
+  "manufacturer": "Generic",
+  "model": "Sealed 12 V 5 Ah battery",
+  "version": "1.0.10",
   "status": "stable",
   "documentation_only": true,
   "minimum_fritzing_version": "1.0.7",
-  "release_filename": "Bateria_12V_5Ah_v1.0.3.fzpz",
-  "title": "Batería genérica 12 V 5 Ah",
+  "release_filename": "Battery_12V_5Ah_v1.0.10.fzpz",
+  "title": "Generic 12 V 5 Ah Battery",
   "slug": "battery-12V5Ah",
-  "description": "Batería sellada de plomo-ácido genérica de 12 V y 5 Ah para documentación de conexiones en Fritzing.",
-  "author": "Biblioteca Profesional Fritzing",
+  "description": "Generic 12 V 5 Ah sealed lead-acid battery for documenting electrical connections in Fritzing.",
+  "author": "Professional Fritzing Library",
   "fzp": "source/part.battery-12V5Ah.fzp",
   "views": {
     "breadboard": "source/svg.breadboard.battery-12V5Ah.svg",
@@ -21,13 +21,14 @@
   "connectors": [
     {
       "id": "connector0",
-      "name": "+",
-      "description": "Terminal positivo de 12 V"
+      "name": "Positive (+)",
+      "description": "12 V positive terminal"
     },
     {
       "id": "connector1",
-      "name": "-",
-      "description": "Terminal negativo / retorno"
+      "name": "Negative (-)",
+      "description": "Negative terminal / return"
     }
-  ]
+  ],
+  "language": "en"
 }

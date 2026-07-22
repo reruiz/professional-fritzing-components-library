@@ -34,13 +34,13 @@ Este archivo es actualizado automáticamente por `scripts/build_catalog.py`.
 - **Fuente:** `components/accessories/batteries/battery-12V7Ah/source/`
 - **Manifiesto:** `components/accessories/batteries/battery-12V7Ah/MANIFEST.md`
 
-## 002 — Genérico Batería sellada 12 V 5 Ah
+## 002 — Generic Sealed 12 V 5 Ah battery
 
 - **ID interno:** `battery-12V5Ah`
 - **Categoría:** power
-- **Fabricante:** Genérico
-- **Modelo:** Batería sellada 12 V 5 Ah
-- **Versión de la pieza:** `1.0.3`
+- **Fabricante:** Generic
+- **Modelo:** Sealed 12 V 5 Ah battery
+- **Versión de la pieza:** `1.0.10`
 - **Estado de la pieza:** Estable
 - **Incluida en la biblioteca maestra:** Sí
 - **Estado comercial del equipo:** No evaluado por esta biblioteca
@@ -52,9 +52,9 @@ Este archivo es actualizado automáticamente por `scripts/build_catalog.py`.
 - **Simulación:** No
 - **Uso principal:** Documentación profesional de conexiones
 - **Fritzing mínimo probado:** `1.0.7`
-- **Última revisión de la pieza:** 2026-07-20
-- **Pieza:** `components/accessories/batteries/battery-12V5Ah/release/Bateria_12V_5Ah_v1.0.3.fzpz`
-- **SHA-256 de la pieza:** `7a55f60b48e7295fe9e045b6e83a1aa0b4c9f9e53eda096bd228a61721352519`
+- **Última revisión de la pieza:** 2026-07-22
+- **Pieza:** `components/accessories/batteries/battery-12V5Ah/release/Battery_12V_5Ah_v1.0.10.fzpz`
+- **SHA-256 de la pieza:** `e10b235c6553c8966ac5e1a6315f29d147920f2470f71160107e361b50eaeab6`
 - **Fuente:** `components/accessories/batteries/battery-12V5Ah/source/`
 - **Manifiesto:** `components/accessories/batteries/battery-12V5Ah/MANIFEST.md`
 
