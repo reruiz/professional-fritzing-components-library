@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" version="1.2" baseProfile="tiny" width="64px" height="48px" viewBox="0 0 64 48">
+  <g id="icon">
+    <rect x="4" y="8" width="56" height="36" rx="2" ry="2" fill="#1a1a1a" stroke="#444" stroke-width="1.5"/>
+    <rect x="10" y="5" width="6" height="5" fill="#d22"/>
+    <rect x="22" y="5" width="6" height="5" fill="#bbb"/>
+    <text x="14" y="28" font-family="Droid Sans, Arial, sans-serif" font-size="9" fill="#fff">12V 7Ah</text>
+  </g>
+</svg>

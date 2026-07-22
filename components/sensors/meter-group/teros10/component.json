@@ -1,0 +1,11 @@
+{
+  "id": "teros10",
+  "category": "sensors",
+  "manufacturer": "METER Group",
+  "model": "TEROS 10",
+  "version": "1.0.7",
+  "status": "stable",
+  "documentation_only": true,
+  "minimum_fritzing_version": "1.0.7",
+  "release_filename": "METER_Group_TEROS_10_v1.0.7.fzpz"
+}

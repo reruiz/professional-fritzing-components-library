@@ -1,0 +1,13 @@
+*.fzpz binary
+*.fzbz binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.pdf binary
+*.dxf binary
+*.svg text eol=lf
+*.fzp text eol=lf
+*.fzb text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf

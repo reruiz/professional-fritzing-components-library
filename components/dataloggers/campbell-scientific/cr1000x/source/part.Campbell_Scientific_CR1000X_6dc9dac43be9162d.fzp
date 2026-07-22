@@ -1,0 +1,662 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module fritzingVersion="1.0.7" moduleId="Campbell_Scientific_CR1000X_6dc9dac43be9162d">
+  <version>1.1.0</version>
+  <author>Esteban Ruiz — Biblioteca Profesional Fritzing</author>
+  <title>Campbell Scientific CR1000X</title>
+  <label>CR1000X</label>
+  <date>2026-07-18</date>
+  <description>Campbell Scientific CR1000X data logger part for professional wiring documentation in Fritzing. Version 1.1.0 includes 54 connection points, breadboard/icon views, and a schematic aligned to the 0.1 inch grid. This is a documentation-only part and does not include a PCB footprint or simulation model.</description>
+  <tags>
+    <tag>Campbell Scientific</tag>
+    <tag>CR1000X</tag>
+    <tag>data logger</tag>
+    <tag>datalogger</tag>
+    <tag>instrumentation</tag>
+    <tag>sensor wiring</tag>
+    <tag>field monitoring</tag>
+  </tags>
+  <properties>
+    <property name="family">Data Logger</property>
+    <property name="variant">CR1000X</property>
+    <property name="manufacturer">Campbell Scientific</property>
+    <property name="part number">CR1000X</property>
+    <property name="terminal count">54</property>
+    <property name="package">External instrument</property>
+    <property name="documentation only">Yes</property>
+    <property name="pcb view">No</property>
+    <property name="minimum Fritzing version">1.0.7</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/Campbell_Scientific_CR1000X_6dc9dac43be9162d_icon.svg">
+        <layer layerId="icon" />
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/Campbell_Scientific_CR1000X_6dc9dac43be9162d_breadboard.svg">
+        <layer layerId="breadboard" />
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/Campbell_Scientific_CR1000X_6dc9dac43be9162d_schematic.svg">
+        <layer layerId="schematic" />
+      </layers>
+    </schematicView>
+  </views>
+  <connectors>
+    <connector id="connector0" type="female" name="POWER IN G">
+      <description>Power In negative / ground terminal</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector0pin" terminalId="connector0terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector0pin" terminalId="connector0terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector1" type="female" name="POWER IN V+">
+      <description>Power In positive terminal, 10 to 18 VDC</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector1pin" terminalId="connector1terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector1pin" terminalId="connector1terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector2" type="female" name="1H">
+      <description>Analog differential input 1 high / single-ended input SE1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector2pin" terminalId="connector2terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector2pin" terminalId="connector2terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector3" type="female" name="1L">
+      <description>Analog differential input 1 low / single-ended input SE2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector3pin" terminalId="connector3terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector3pin" terminalId="connector3terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector4" type="female" name="G A1">
+      <description>Analog ground near differential input 1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector4pin" terminalId="connector4terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector4pin" terminalId="connector4terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector5" type="female" name="2H">
+      <description>Analog differential input 2 high / single-ended input SE3</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector5pin" terminalId="connector5terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector5pin" terminalId="connector5terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector6" type="female" name="2L">
+      <description>Analog differential input 2 low / single-ended input SE4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector6pin" terminalId="connector6terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector6pin" terminalId="connector6terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector7" type="female" name="G A2">
+      <description>Analog ground near differential input 2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector7pin" terminalId="connector7terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector7pin" terminalId="connector7terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector8" type="female" name="VX1">
+      <description>Voltage excitation terminal 1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector8pin" terminalId="connector8terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector8pin" terminalId="connector8terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector9" type="female" name="VX2">
+      <description>Voltage excitation terminal 2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector9pin" terminalId="connector9terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector9pin" terminalId="connector9terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector10" type="female" name="G VX12">
+      <description>Ground near VX1 and VX2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector10pin" terminalId="connector10terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector10pin" terminalId="connector10terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector11" type="female" name="3H">
+      <description>Analog differential input 3 high / single-ended input SE5</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector11pin" terminalId="connector11terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector11pin" terminalId="connector11terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector12" type="female" name="3L">
+      <description>Analog differential input 3 low / single-ended input SE6</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector12pin" terminalId="connector12terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector12pin" terminalId="connector12terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector13" type="female" name="G A3">
+      <description>Analog ground near differential input 3</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector13pin" terminalId="connector13terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector13pin" terminalId="connector13terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector14" type="female" name="4H">
+      <description>Analog differential input 4 high / single-ended input SE7</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector14pin" terminalId="connector14terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector14pin" terminalId="connector14terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector15" type="female" name="4L">
+      <description>Analog differential input 4 low / single-ended input SE8</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector15pin" terminalId="connector15terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector15pin" terminalId="connector15terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector16" type="female" name="G A4">
+      <description>Analog ground near differential input 4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector16pin" terminalId="connector16terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector16pin" terminalId="connector16terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector17" type="female" name="P1">
+      <description>Pulse input terminal 1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector17pin" terminalId="connector17terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector17pin" terminalId="connector17terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector18" type="female" name="G P">
+      <description>Ground near pulse inputs</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector18pin" terminalId="connector18terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector18pin" terminalId="connector18terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector19" type="female" name="P2">
+      <description>Pulse input terminal 2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector19pin" terminalId="connector19terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector19pin" terminalId="connector19terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector20" type="female" name="5H">
+      <description>Analog differential input 5 high / single-ended input SE9</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector20pin" terminalId="connector20terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector20pin" terminalId="connector20terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector21" type="female" name="5L">
+      <description>Analog differential input 5 low / single-ended input SE10</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector21pin" terminalId="connector21terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector21pin" terminalId="connector21terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector22" type="female" name="G A5">
+      <description>Analog ground near differential input 5</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector22pin" terminalId="connector22terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector22pin" terminalId="connector22terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector23" type="female" name="6H">
+      <description>Analog differential input 6 high / single-ended input SE11</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector23pin" terminalId="connector23terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector23pin" terminalId="connector23terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector24" type="female" name="6L">
+      <description>Analog differential input 6 low / single-ended input SE12</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector24pin" terminalId="connector24terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector24pin" terminalId="connector24terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector25" type="female" name="G A6">
+      <description>Analog ground near differential input 6</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector25pin" terminalId="connector25terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector25pin" terminalId="connector25terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector26" type="female" name="VX3">
+      <description>Voltage excitation terminal 3</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector26pin" terminalId="connector26terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector26pin" terminalId="connector26terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector27" type="female" name="VX4">
+      <description>Voltage excitation terminal 4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector27pin" terminalId="connector27terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector27pin" terminalId="connector27terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector28" type="female" name="G VX34">
+      <description>Ground near VX3 and VX4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector28pin" terminalId="connector28terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector28pin" terminalId="connector28terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector29" type="female" name="7H">
+      <description>Analog differential input 7 high / single-ended input SE13</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector29pin" terminalId="connector29terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector29pin" terminalId="connector29terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector30" type="female" name="7L">
+      <description>Analog differential input 7 low / single-ended input SE14</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector30pin" terminalId="connector30terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector30pin" terminalId="connector30terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector31" type="female" name="G A7">
+      <description>Analog ground near differential input 7</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector31pin" terminalId="connector31terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector31pin" terminalId="connector31terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector32" type="female" name="8H">
+      <description>Analog differential input 8 high / single-ended input SE15</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector32pin" terminalId="connector32terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector32pin" terminalId="connector32terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector33" type="female" name="8L">
+      <description>Analog differential input 8 low / single-ended input SE16</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector33pin" terminalId="connector33terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector33pin" terminalId="connector33terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector34" type="female" name="G A8">
+      <description>Analog ground near differential input 8</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector34pin" terminalId="connector34terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector34pin" terminalId="connector34terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector35" type="female" name="5V">
+      <description>Regulated 5 VDC output</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector35pin" terminalId="connector35terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector35pin" terminalId="connector35terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector36" type="female" name="G 5V">
+      <description>Ground near 5 V output</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector36pin" terminalId="connector36terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector36pin" terminalId="connector36terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector37" type="female" name="SW12-1">
+      <description>Switched 12 V output 1</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector37pin" terminalId="connector37terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector37pin" terminalId="connector37terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector38" type="female" name="SW12-2">
+      <description>Switched 12 V output 2</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector38pin" terminalId="connector38terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector38pin" terminalId="connector38terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector39" type="female" name="12V">
+      <description>Unregulated 12 V output</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector39pin" terminalId="connector39terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector39pin" terminalId="connector39terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector40" type="female" name="G 12V">
+      <description>Ground near 12 V outputs</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector40pin" terminalId="connector40terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector40pin" terminalId="connector40terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector41" type="female" name="C1">
+      <description>Control terminal C1 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector41pin" terminalId="connector41terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector41pin" terminalId="connector41terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector42" type="female" name="C2">
+      <description>Control terminal C2 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector42pin" terminalId="connector42terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector42pin" terminalId="connector42terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector43" type="female" name="C3">
+      <description>Control terminal C3 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector43pin" terminalId="connector43terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector43pin" terminalId="connector43terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector44" type="female" name="C4">
+      <description>Control terminal C4 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector44pin" terminalId="connector44terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector44pin" terminalId="connector44terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector45" type="female" name="G C14">
+      <description>Ground near C1 to C4</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector45pin" terminalId="connector45terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector45pin" terminalId="connector45terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector46" type="female" name="C5">
+      <description>Control terminal C5 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector46pin" terminalId="connector46terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector46pin" terminalId="connector46terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector47" type="female" name="C6">
+      <description>Control terminal C6 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector47pin" terminalId="connector47terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector47pin" terminalId="connector47terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector48" type="female" name="RG1">
+      <description>Resistive ground terminal 1 for current-loop measurement</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector48pin" terminalId="connector48terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector48pin" terminalId="connector48terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector49" type="female" name="C7">
+      <description>Control terminal C7 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector49pin" terminalId="connector49terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector49pin" terminalId="connector49terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector50" type="female" name="C8">
+      <description>Control terminal C8 / digital I/O / communications</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector50pin" terminalId="connector50terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector50pin" terminalId="connector50terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector51" type="female" name="RG2">
+      <description>Resistive ground terminal 2 for current-loop measurement</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector51pin" terminalId="connector51terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector51pin" terminalId="connector51terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector52" type="female" name="G C58">
+      <description>Ground near C5 to C8</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector52pin" terminalId="connector52terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector52pin" terminalId="connector52terminal" />
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector53" type="female" name="EARTH LUG">
+      <description>Central chassis / earth ground lug</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector53pin" terminalId="connector53terminal" />
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector53pin" terminalId="connector53terminal" />
+        </schematicView>
+      </views>
+    </connector>
+  </connectors>
+  <buses>
+    <bus id="ground_bus">
+      <nodeMember connectorId="connector0" />
+      <nodeMember connectorId="connector4" />
+      <nodeMember connectorId="connector7" />
+      <nodeMember connectorId="connector10" />
+      <nodeMember connectorId="connector13" />
+      <nodeMember connectorId="connector16" />
+      <nodeMember connectorId="connector18" />
+      <nodeMember connectorId="connector22" />
+      <nodeMember connectorId="connector25" />
+      <nodeMember connectorId="connector28" />
+      <nodeMember connectorId="connector31" />
+      <nodeMember connectorId="connector34" />
+      <nodeMember connectorId="connector36" />
+      <nodeMember connectorId="connector40" />
+      <nodeMember connectorId="connector45" />
+      <nodeMember connectorId="connector52" />
+    </bus>
+  </buses>
+</module>

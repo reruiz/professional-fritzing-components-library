@@ -1,0 +1,524 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="9.36in" height="4.68in" viewBox="0 0 1240 590">
+<g id="breadboard">
+<rect x="36" y="22" width="1166" height="536" rx="16" fill="#1f2126" stroke="#0f1012" stroke-width="5"/>
+<rect x="51" y="37" width="1136" height="506" rx="10" fill="#23252b" stroke="#4a4c51" stroke-width="2"/>
+<path d="M36,120 L10,145 L10,190 L36,190 Z M36,280 L10,305 L10,350 L36,350 Z" fill="#1f2126" stroke="#0f1012" stroke-width="4"/>
+<path d="M1202,96 L1228,120 L1228,158 L1202,158 Z M1202,432 L1228,456 L1228,494 L1202,494 Z" fill="#1f2126" stroke="#0f1012" stroke-width="4"/>
+<circle cx="100" cy="146" r="18" fill="#111315" stroke="#030405" stroke-width="2"/>
+<circle cx="100" cy="146" r="11" fill="#f6f7f9" stroke="#757a80" stroke-width="2"/>
+<line x1="88" y1="146" x2="112" y2="146" stroke="#666" stroke-width="2"/>
+<circle cx="100" cy="310" r="18" fill="#111315" stroke="#030405" stroke-width="2"/>
+<circle cx="100" cy="310" r="11" fill="#f6f7f9" stroke="#757a80" stroke-width="2"/>
+<line x1="88" y1="310" x2="112" y2="310" stroke="#666" stroke-width="2"/>
+<circle cx="100" cy="474" r="18" fill="#111315" stroke="#030405" stroke-width="2"/>
+<circle cx="100" cy="474" r="11" fill="#f6f7f9" stroke="#757a80" stroke-width="2"/>
+<line x1="88" y1="474" x2="112" y2="474" stroke="#666" stroke-width="2"/>
+<g class="strip">
+<rect x="175" y="128" width="498" height="84" rx="2.5" fill="#4fb261" stroke="#21412b" stroke-width="2"/>
+<rect x="187" y="136" width="474" height="16" rx="1.8" fill="#63c575" stroke="#2b7740" stroke-width="1.2"/>
+<rect x="187" y="160" width="474" height="20" rx="1.2" fill="#58bc6a" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="183" width="474" height="17" rx="1.2" fill="#5cc06e" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector2pin" cx="195" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector2terminal" cx="195" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="195" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">1H</text>
+<circle cx="195" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="191" y1="191.5" x2="199" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="192.3" y1="188.7" x2="197.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="213" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector3pin" cx="221" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector3terminal" cx="221" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="221" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">1L</text>
+<circle cx="221" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="217" y1="191.5" x2="225" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="218.3" y1="188.7" x2="223.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="239" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector4pin" cx="247" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector4terminal" cx="247" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="247" y1="164.05" x2="247" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="241.9" y1="170.85" x2="252.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="243.6" y1="173.4" x2="250.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="245.3" y1="175.95" x2="248.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="247" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="243" y1="191.5" x2="251" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="244.3" y1="188.7" x2="249.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="265" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector5pin" cx="273" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector5terminal" cx="273" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="273" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">2H</text>
+<circle cx="273" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="269" y1="191.5" x2="277" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="270.3" y1="188.7" x2="275.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="291" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector6pin" cx="299" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector6terminal" cx="299" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="299" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">2L</text>
+<circle cx="299" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="295" y1="191.5" x2="303" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="296.3" y1="188.7" x2="301.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="317" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector7pin" cx="325" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector7terminal" cx="325" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="325" y1="164.05" x2="325" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="319.9" y1="170.85" x2="330.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="321.6" y1="173.4" x2="328.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="323.3" y1="175.95" x2="326.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="325" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="321" y1="191.5" x2="329" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="322.3" y1="188.7" x2="327.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="343" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector8pin" cx="351" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector8terminal" cx="351" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="351" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">VX1</text>
+<circle cx="351" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="347" y1="191.5" x2="355" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="348.3" y1="188.7" x2="353.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="369" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector9pin" cx="377" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector9terminal" cx="377" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="377" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">VX2</text>
+<circle cx="377" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="373" y1="191.5" x2="381" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="374.3" y1="188.7" x2="379.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="395" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector10pin" cx="403" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector10terminal" cx="403" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="403" y1="164.05" x2="403" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="397.9" y1="170.85" x2="408.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="399.6" y1="173.4" x2="406.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="401.3" y1="175.95" x2="404.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="403" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="399" y1="191.5" x2="407" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="400.3" y1="188.7" x2="405.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="421" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector11pin" cx="429" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector11terminal" cx="429" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="429" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">3H</text>
+<circle cx="429" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="425" y1="191.5" x2="433" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="426.3" y1="188.7" x2="431.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="447" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector12pin" cx="455" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector12terminal" cx="455" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="455" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">3L</text>
+<circle cx="455" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="451" y1="191.5" x2="459" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="452.3" y1="188.7" x2="457.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="473" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector13pin" cx="481" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector13terminal" cx="481" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="481" y1="164.05" x2="481" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="475.9" y1="170.85" x2="486.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="477.6" y1="173.4" x2="484.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="479.3" y1="175.95" x2="482.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="481" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="477" y1="191.5" x2="485" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="478.3" y1="188.7" x2="483.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="499" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector14pin" cx="507" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector14terminal" cx="507" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="507" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">4H</text>
+<circle cx="507" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="503" y1="191.5" x2="511" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="504.3" y1="188.7" x2="509.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="525" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector15pin" cx="533" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector15terminal" cx="533" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="533" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">4L</text>
+<circle cx="533" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="529" y1="191.5" x2="537" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="530.3" y1="188.7" x2="535.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="551" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector16pin" cx="559" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector16terminal" cx="559" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="559" y1="164.05" x2="559" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="553.9" y1="170.85" x2="564.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="555.6" y1="173.4" x2="562.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="557.3" y1="175.95" x2="560.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="559" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="555" y1="191.5" x2="563" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="556.3" y1="188.7" x2="561.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="577" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector17pin" cx="585" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector17terminal" cx="585" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="585" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">P1</text>
+<circle cx="585" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="581" y1="191.5" x2="589" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="582.3" y1="188.7" x2="587.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="603" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector18pin" cx="611" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector18terminal" cx="611" cy="144" r="0.6" fill="none" stroke="none"/>
+<line x1="611" y1="164.05" x2="611" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="605.9" y1="170.85" x2="616.1" y2="170.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="607.6" y1="173.4" x2="614.4" y2="173.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="609.3" y1="175.95" x2="612.7" y2="175.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="611" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="607" y1="191.5" x2="615" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="608.3" y1="188.7" x2="613.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="629" y="136.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector19pin" cx="637" cy="144" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector19terminal" cx="637" cy="144" r="0.6" fill="none" stroke="none"/>
+<text x="637" y="174" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">P2</text>
+<circle cx="637" cy="191.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="633" y1="191.5" x2="641" y2="191.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="634.3" y1="188.7" x2="639.7" y2="194.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+</g>
+<g class="strip">
+<rect x="175" y="295" width="420" height="84" rx="2.5" fill="#4fb261" stroke="#21412b" stroke-width="2"/>
+<rect x="187" y="303" width="396" height="16" rx="1.8" fill="#63c575" stroke="#2b7740" stroke-width="1.2"/>
+<rect x="187" y="327" width="396" height="20" rx="1.2" fill="#58bc6a" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="350" width="396" height="17" rx="1.2" fill="#5cc06e" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector20pin" cx="195" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector20terminal" cx="195" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="195" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">5H</text>
+<circle cx="195" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="191" y1="358.5" x2="199" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="192.3" y1="355.7" x2="197.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="213" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector21pin" cx="221" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector21terminal" cx="221" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="221" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">5L</text>
+<circle cx="221" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="217" y1="358.5" x2="225" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="218.3" y1="355.7" x2="223.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="239" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector22pin" cx="247" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector22terminal" cx="247" cy="311" r="0.6" fill="none" stroke="none"/>
+<line x1="247" y1="331.05" x2="247" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="241.9" y1="337.85" x2="252.1" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="243.6" y1="340.4" x2="250.4" y2="340.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="245.3" y1="342.95" x2="248.7" y2="342.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="247" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="243" y1="358.5" x2="251" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="244.3" y1="355.7" x2="249.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="265" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector23pin" cx="273" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector23terminal" cx="273" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="273" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">6H</text>
+<circle cx="273" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="269" y1="358.5" x2="277" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="270.3" y1="355.7" x2="275.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="291" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector24pin" cx="299" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector24terminal" cx="299" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="299" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">6L</text>
+<circle cx="299" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="295" y1="358.5" x2="303" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="296.3" y1="355.7" x2="301.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="317" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector25pin" cx="325" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector25terminal" cx="325" cy="311" r="0.6" fill="none" stroke="none"/>
+<line x1="325" y1="331.05" x2="325" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="319.9" y1="337.85" x2="330.1" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="321.6" y1="340.4" x2="328.4" y2="340.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="323.3" y1="342.95" x2="326.7" y2="342.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="325" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="321" y1="358.5" x2="329" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="322.3" y1="355.7" x2="327.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="343" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector26pin" cx="351" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector26terminal" cx="351" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="351" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">VX3</text>
+<circle cx="351" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="347" y1="358.5" x2="355" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="348.3" y1="355.7" x2="353.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="369" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector27pin" cx="377" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector27terminal" cx="377" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="377" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">VX4</text>
+<circle cx="377" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="373" y1="358.5" x2="381" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="374.3" y1="355.7" x2="379.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="395" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector28pin" cx="403" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector28terminal" cx="403" cy="311" r="0.6" fill="none" stroke="none"/>
+<line x1="403" y1="331.05" x2="403" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="397.9" y1="337.85" x2="408.1" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="399.6" y1="340.4" x2="406.4" y2="340.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="401.3" y1="342.95" x2="404.7" y2="342.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="403" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="399" y1="358.5" x2="407" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="400.3" y1="355.7" x2="405.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="421" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector29pin" cx="429" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector29terminal" cx="429" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="429" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">7H</text>
+<circle cx="429" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="425" y1="358.5" x2="433" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="426.3" y1="355.7" x2="431.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="447" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector30pin" cx="455" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector30terminal" cx="455" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="455" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">7L</text>
+<circle cx="455" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="451" y1="358.5" x2="459" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="452.3" y1="355.7" x2="457.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="473" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector31pin" cx="481" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector31terminal" cx="481" cy="311" r="0.6" fill="none" stroke="none"/>
+<line x1="481" y1="331.05" x2="481" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="475.9" y1="337.85" x2="486.1" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="477.6" y1="340.4" x2="484.4" y2="340.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="479.3" y1="342.95" x2="482.7" y2="342.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="481" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="477" y1="358.5" x2="485" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="478.3" y1="355.7" x2="483.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="499" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector32pin" cx="507" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector32terminal" cx="507" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="507" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">8H</text>
+<circle cx="507" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="503" y1="358.5" x2="511" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="504.3" y1="355.7" x2="509.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="525" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector33pin" cx="533" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector33terminal" cx="533" cy="311" r="0.6" fill="none" stroke="none"/>
+<text x="533" y="341" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">8L</text>
+<circle cx="533" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="529" y1="358.5" x2="537" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="530.3" y1="355.7" x2="535.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="551" y="303.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector34pin" cx="559" cy="311" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector34terminal" cx="559" cy="311" r="0.6" fill="none" stroke="none"/>
+<line x1="559" y1="331.05" x2="559" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="553.9" y1="337.85" x2="564.1" y2="337.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="555.6" y1="340.4" x2="562.4" y2="340.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="557.3" y1="342.95" x2="560.7" y2="342.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="559" cy="358.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="555" y1="358.5" x2="563" y2="358.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="556.3" y1="355.7" x2="561.7" y2="361.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+</g>
+<g class="strip">
+<rect x="175" y="462" width="498" height="84" rx="2.5" fill="#4fb261" stroke="#21412b" stroke-width="2"/>
+<rect x="187" y="470" width="474" height="16" rx="1.8" fill="#63c575" stroke="#2b7740" stroke-width="1.2"/>
+<rect x="187" y="494" width="474" height="20" rx="1.2" fill="#58bc6a" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="517" width="474" height="17" rx="1.2" fill="#5cc06e" stroke="#2b7740" stroke-width="1"/>
+<rect x="187" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector35pin" cx="195" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector35terminal" cx="195" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="195" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">5V</text>
+<circle cx="195" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="191" y1="525.5" x2="199" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="192.3" y1="522.7" x2="197.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="213" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector36pin" cx="221" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector36terminal" cx="221" cy="478" r="0.6" fill="none" stroke="none"/>
+<line x1="221" y1="498.05" x2="221" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="215.9" y1="504.85" x2="226.1" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="217.6" y1="507.4" x2="224.4" y2="507.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="219.3" y1="509.95" x2="222.7" y2="509.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="221" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="217" y1="525.5" x2="225" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="218.3" y1="522.7" x2="223.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="239" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector37pin" cx="247" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector37terminal" cx="247" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="247" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="5.4" font-weight="bold" fill="#101315" text-anchor="middle">SW12-1</text>
+<circle cx="247" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="243" y1="525.5" x2="251" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="244.3" y1="522.7" x2="249.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="265" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector38pin" cx="273" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector38terminal" cx="273" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="273" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="5.4" font-weight="bold" fill="#101315" text-anchor="middle">SW12-2</text>
+<circle cx="273" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="269" y1="525.5" x2="277" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="270.3" y1="522.7" x2="275.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="291" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector39pin" cx="299" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector39terminal" cx="299" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="299" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">12V</text>
+<circle cx="299" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="295" y1="525.5" x2="303" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="296.3" y1="522.7" x2="301.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="317" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector40pin" cx="325" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector40terminal" cx="325" cy="478" r="0.6" fill="none" stroke="none"/>
+<line x1="325" y1="498.05" x2="325" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="319.9" y1="504.85" x2="330.1" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="321.6" y1="507.4" x2="328.4" y2="507.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="323.3" y1="509.95" x2="326.7" y2="509.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="325" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="321" y1="525.5" x2="329" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="322.3" y1="522.7" x2="327.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="343" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector41pin" cx="351" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector41terminal" cx="351" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="351" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C1</text>
+<circle cx="351" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="347" y1="525.5" x2="355" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="348.3" y1="522.7" x2="353.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="369" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector42pin" cx="377" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector42terminal" cx="377" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="377" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C2</text>
+<circle cx="377" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="373" y1="525.5" x2="381" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="374.3" y1="522.7" x2="379.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="395" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector43pin" cx="403" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector43terminal" cx="403" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="403" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C3</text>
+<circle cx="403" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="399" y1="525.5" x2="407" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="400.3" y1="522.7" x2="405.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="421" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector44pin" cx="429" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector44terminal" cx="429" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="429" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C4</text>
+<circle cx="429" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="425" y1="525.5" x2="433" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="426.3" y1="522.7" x2="431.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="447" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector45pin" cx="455" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector45terminal" cx="455" cy="478" r="0.6" fill="none" stroke="none"/>
+<line x1="455" y1="498.05" x2="455" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="449.9" y1="504.85" x2="460.1" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="451.6" y1="507.4" x2="458.4" y2="507.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="453.3" y1="509.95" x2="456.7" y2="509.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="455" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="451" y1="525.5" x2="459" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="452.3" y1="522.7" x2="457.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="473" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector46pin" cx="481" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector46terminal" cx="481" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="481" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C5</text>
+<circle cx="481" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="477" y1="525.5" x2="485" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="478.3" y1="522.7" x2="483.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="499" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector47pin" cx="507" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector47terminal" cx="507" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="507" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C6</text>
+<circle cx="507" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="503" y1="525.5" x2="511" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="504.3" y1="522.7" x2="509.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="525" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector48pin" cx="533" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector48terminal" cx="533" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="533" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">RG1</text>
+<circle cx="533" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="529" y1="525.5" x2="537" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="530.3" y1="522.7" x2="535.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="551" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector49pin" cx="559" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector49terminal" cx="559" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="559" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C7</text>
+<circle cx="559" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="555" y1="525.5" x2="563" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="556.3" y1="522.7" x2="561.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="577" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector50pin" cx="585" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector50terminal" cx="585" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="585" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.6" font-weight="bold" fill="#101315" text-anchor="middle">C8</text>
+<circle cx="585" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="581" y1="525.5" x2="589" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="582.3" y1="522.7" x2="587.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="603" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector51pin" cx="611" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector51terminal" cx="611" cy="478" r="0.6" fill="none" stroke="none"/>
+<text x="611" y="508" font-family="DejaVu Sans, Arial, sans-serif" font-size="6.6" font-weight="bold" fill="#101315" text-anchor="middle">RG2</text>
+<circle cx="611" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="607" y1="525.5" x2="615" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="608.3" y1="522.7" x2="613.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+<rect x="629" y="470.5" width="16" height="15" rx="1.3" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector52pin" cx="637" cy="478" r="6.2" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector52terminal" cx="637" cy="478" r="0.6" fill="none" stroke="none"/>
+<line x1="637" y1="498.05" x2="637" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="631.9" y1="504.85" x2="642.1" y2="504.85" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="633.6" y1="507.4" x2="640.4" y2="507.4" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/><line x1="635.3" y1="509.95" x2="638.7" y2="509.95" stroke="#101315" stroke-width="1.19" stroke-linecap="round"/>
+<circle cx="637" cy="525.5" r="6.4" fill="#6ec982" stroke="#22412c" stroke-width="1.2"/>
+<line x1="633" y1="525.5" x2="641" y2="525.5" stroke="#203228" stroke-width="1.5" stroke-linecap="round"/>
+<line x1="634.3" y1="522.7" x2="639.7" y2="528.3" stroke="#203228" stroke-width="1" stroke-linecap="round"/>
+</g>
+<text x="84" y="109" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#00b7ff" text-anchor="start">SE</text>
+<text x="84" y="129" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#f0f2f5" text-anchor="start">DIFF</text>
+<text x="195" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">1</text>
+<text x="221" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">2</text>
+<text x="273" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">3</text>
+<text x="299" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">4</text>
+<text x="429" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">5</text>
+<text x="455" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">6</text>
+<text x="507" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">7</text>
+<text x="533" y="108" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">8</text>
+<text x="195" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="221" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="247" y1="112.4" x2="247" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="242.2" y1="118.8" x2="251.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="243.8" y1="121.2" x2="250.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="245.4" y1="123.6" x2="248.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="273" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="299" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="325" y1="112.4" x2="325" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="320.2" y1="118.8" x2="329.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="321.8" y1="121.2" x2="328.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="323.4" y1="123.6" x2="326.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="351" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 351 122)">VX1</text>
+<text x="377" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 377 122)">VX2</text>
+<line x1="403" y1="112.4" x2="403" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="398.2" y1="118.8" x2="407.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="399.8" y1="121.2" x2="406.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="401.4" y1="123.6" x2="404.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="429" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="455" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="481" y1="112.4" x2="481" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="476.2" y1="118.8" x2="485.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="477.8" y1="121.2" x2="484.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="479.4" y1="123.6" x2="482.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="507" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="533" y="124" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="559" y1="112.4" x2="559" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="554.2" y1="118.8" x2="563.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="555.8" y1="121.2" x2="562.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="557.4" y1="123.6" x2="560.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="585" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 585 122)">P1</text>
+<line x1="611" y1="112.4" x2="611" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="606.2" y1="118.8" x2="615.8" y2="118.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="607.8" y1="121.2" x2="614.2" y2="121.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="609.4" y1="123.6" x2="612.6" y2="123.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="637" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 637 122)">P2</text>
+<text x="208" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">1</text>
+<text x="286" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">2</text>
+<text x="442" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">3</text>
+<text x="520" y="122" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">4</text>
+<text x="84" y="276" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="bold" fill="#00b7ff" text-anchor="start">SE</text>
+<text x="84" y="296" font-family="DejaVu Sans, Arial, sans-serif" font-size="18" font-weight="normal" fill="#f0f2f5" text-anchor="start">DIFF</text>
+<text x="195" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">9</text>
+<text x="221" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">10</text>
+<text x="273" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">11</text>
+<text x="299" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">12</text>
+<text x="429" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">13</text>
+<text x="455" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">14</text>
+<text x="507" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">15</text>
+<text x="533" y="275" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#00b7ff" text-anchor="middle">16</text>
+<text x="195" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="221" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="247" y1="279.4" x2="247" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="242.2" y1="285.8" x2="251.8" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="243.8" y1="288.2" x2="250.2" y2="288.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="245.4" y1="290.6" x2="248.6" y2="290.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="273" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="299" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="325" y1="279.4" x2="325" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="320.2" y1="285.8" x2="329.8" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="321.8" y1="288.2" x2="328.2" y2="288.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="323.4" y1="290.6" x2="326.6" y2="290.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="351" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 351 289)">VX3</text>
+<text x="377" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 377 289)">VX4</text>
+<line x1="403" y1="279.4" x2="403" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="398.2" y1="285.8" x2="407.8" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="399.8" y1="288.2" x2="406.2" y2="288.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="401.4" y1="290.6" x2="404.6" y2="290.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="429" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="455" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="481" y1="279.4" x2="481" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="476.2" y1="285.8" x2="485.8" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="477.8" y1="288.2" x2="484.2" y2="288.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="479.4" y1="290.6" x2="482.6" y2="290.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="507" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">H</text>
+<text x="533" y="291" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle">L</text>
+<line x1="559" y1="279.4" x2="559" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="554.2" y1="285.8" x2="563.8" y2="285.8" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="555.8" y1="288.2" x2="562.2" y2="288.2" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/><line x1="557.4" y1="290.6" x2="560.6" y2="290.6" stroke="#f0f2f5" stroke-width="1.04" stroke-linecap="round"/>
+<text x="208" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">5</text>
+<text x="286" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">6</text>
+<text x="442" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">7</text>
+<text x="520" y="289" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#f0f2f5" text-anchor="middle">8</text>
+<text x="195" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#ff3d43" text-anchor="middle" transform="rotate(-90 195 454)">5V</text>
+<line x1="221" y1="442.54" x2="221" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="216.32" y1="448.78" x2="225.68" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="217.88" y1="451.12" x2="224.12" y2="451.12" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="219.44" y1="453.46" x2="222.56" y2="453.46" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/>
+<text x="247" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#ff3d43" text-anchor="middle" transform="rotate(-90 247 454)">SW12-1</text>
+<text x="273" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="normal" fill="#ff3d43" text-anchor="middle" transform="rotate(-90 273 454)">SW12-2</text>
+<text x="299" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#ff3d43" text-anchor="middle" transform="rotate(-90 299 454)">12V</text>
+<line x1="325" y1="442.54" x2="325" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="320.32" y1="448.78" x2="329.68" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="321.88" y1="451.12" x2="328.12" y2="451.12" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="323.44" y1="453.46" x2="326.56" y2="453.46" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/>
+<text x="351" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 351 454)">C1</text>
+<text x="377" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 377 454)">C2</text>
+<text x="403" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 403 454)">C3</text>
+<text x="429" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 429 454)">C4</text>
+<line x1="455" y1="442.54" x2="455" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="450.32" y1="448.78" x2="459.68" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="451.88" y1="451.12" x2="458.12" y2="451.12" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="453.44" y1="453.46" x2="456.56" y2="453.46" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/>
+<text x="481" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 481 454)">C5</text>
+<text x="507" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 507 454)">C6</text>
+<text x="533" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 533 454)">RG1</text>
+<text x="559" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 559 454)">C7</text>
+<text x="585" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 585 454)">C8</text>
+<text x="611" y="454" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f0f2f5" text-anchor="middle" transform="rotate(-90 611 454)">RG2</text>
+<line x1="637" y1="442.54" x2="637" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="632.32" y1="448.78" x2="641.68" y2="448.78" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="633.88" y1="451.12" x2="640.12" y2="451.12" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/><line x1="635.44" y1="453.46" x2="638.56" y2="453.46" stroke="#f0f2f5" stroke-width="0.9359999999999999" stroke-linecap="round"/>
+<text x="650" y="56" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#eceef2" text-anchor="end">Power</text>
+<circle cx="678" cy="66" r="6" fill="#a6adb4" stroke="#60666b"/>
+<rect x="668" y="55" width="44" height="53" rx="2.6" fill="#47a55d" stroke="#173b22" stroke-width="2"/>
+<rect x="670.5" y="58" width="39" height="11" rx="1.8" fill="#63c575" stroke="#2d7140" stroke-width="0.8"/>
+<text x="682" y="66.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#101315" text-anchor="middle">G</text>
+<rect x="676" y="75" width="12" height="16" rx="1.1" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector0pin" cx="682" cy="83" r="5.5" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector0terminal" cx="682" cy="83" r="0.6" fill="none" stroke="none"/>
+<text x="698" y="66.5" font-family="DejaVu Sans, Arial, sans-serif" font-size="8.8" font-weight="bold" fill="#101315" text-anchor="middle">V+</text>
+<rect x="692" y="75" width="12" height="16" rx="1.1" fill="#61c273" stroke="#2d7140" stroke-width="1"/>
+<circle id="connector1pin" cx="698" cy="83" r="5.5" fill="#ffffff" fill-opacity="0.001" stroke="#205b32" stroke-width="0.8" stroke-opacity="0.12"/>
+<circle id="connector1terminal" cx="698" cy="83" r="0.6" fill="none" stroke="none"/>
+<text x="690" y="123" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#e8ecef" text-anchor="middle">Power In</text>
+<text x="691" y="135" font-family="DejaVu Sans, Arial, sans-serif" font-size="7.0" font-weight="normal" fill="#d8dde2" text-anchor="middle">Supply Voltage: 10–36 Vdc</text>
+<text x="760" y="88" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#eff1f4" text-anchor="start">SN: 70001</text>
+<text x="950" y="77" font-family="DejaVu Sans, Arial, sans-serif" font-size="26" font-weight="bold" fill="#f4f5f7" text-anchor="start">Campbell</text>
+<text x="997" y="98" font-family="DejaVu Sans, Arial, sans-serif" font-size="10" font-weight="bold" fill="#f4f5f7" text-anchor="start">SCIENTIFIC</text>
+<text x="890" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="normal" fill="#f6f7f9" text-anchor="middle">CR1000</text>
+<text x="988" y="187" font-family="DejaVu Sans, Arial, sans-serif" font-size="34" font-weight="bold" fill="#f0b326" text-anchor="middle">X</text>
+<line x1="835" y1="203" x2="970" y2="203" stroke="#f5f5f5" stroke-width="2"/>
+<text x="903" y="221" font-family="DejaVu Sans, Arial, sans-serif" font-size="9" font-weight="normal" fill="#bec2c8" text-anchor="middle">DATALOGGER</text>
+<circle cx="668" cy="263" r="22" fill="#c5a019" stroke="#8f6d0d" stroke-width="3"/>
+<line x1="668" y1="243" x2="668" y2="283" stroke="#6b5311" stroke-width="2"/>
+<circle id="connector53pin" cx="668" cy="263" r="14" fill="#ffffff" fill-opacity="0.001" stroke="none"/>
+<circle id="connector53terminal" cx="668" cy="263" r="0.8" fill="none" stroke="none"/>
+<line x1="668" y1="289.6" x2="668" y2="299.2" stroke="#e2e6ea" stroke-width="1.7999999999999998" stroke-linecap="round"/><line x1="660.8" y1="299.2" x2="675.2" y2="299.2" stroke="#e2e6ea" stroke-width="1.7999999999999998" stroke-linecap="round"/><line x1="663.2" y1="302.8" x2="672.8" y2="302.8" stroke="#e2e6ea" stroke-width="1.7999999999999998" stroke-linecap="round"/><line x1="665.6" y1="306.4" x2="670.4" y2="306.4" stroke="#e2e6ea" stroke-width="1.7999999999999998" stroke-linecap="round"/>
+<circle cx="722" cy="258" r="7" fill="#b9bdc1" stroke="#444" stroke-width="2"/>
+<text x="722" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6eaee" text-anchor="middle">Act</text>
+<circle cx="784" cy="258" r="10" fill="#3c3f44" stroke="#0c0d0e" stroke-width="2"/>
+<text x="784" y="286" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6eaee" text-anchor="middle">Eject</text>
+<rect x="744" y="292" width="47" height="12" rx="2" fill="#111" stroke="#333"/>
+<text x="767" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6eaee" text-anchor="middle">MicroSD</text>
+<circle cx="668" cy="329" r="12" fill="#c7c9cc" stroke="#666" stroke-width="2"/><circle cx="668" cy="329" r="6" fill="#111" stroke="#444"/>
+<rect x="900" y="245" width="54" height="68" rx="5" fill="#d8dbe1" stroke="#555" stroke-width="2"/>
+<rect x="911" y="258" width="32" height="46" rx="2" fill="#191b20" stroke="#666"/>
+<line x1="916" y1="297" x2="926" y2="297" stroke="#eada00" stroke-width="5"/>
+<line x1="927" y1="297" x2="937" y2="297" stroke="#111" stroke-width="5"/>
+<line x1="938" y1="297" x2="948" y2="297" stroke="#3be63c" stroke-width="5"/>
+<text x="927" y="334" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6eaee" text-anchor="middle">10/100 Ethernet</text>
+<rect x="1031" y="355" width="32" height="10" rx="5" fill="#111" stroke="#777"/>
+<text x="1047" y="394" font-family="DejaVu Sans, Arial, sans-serif" font-size="12" font-weight="normal" fill="#e6eaee" text-anchor="middle">USB</text>
+<text x="767" y="392" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="normal" fill="#f2f4f7" text-anchor="middle">RS-232</text>
+<rect x="740" y="406" width="54" height="68" rx="5" fill="#d8dbe1" stroke="#555" stroke-width="2"/>
+<rect x="751" y="419" width="32" height="46" rx="2" fill="#191b20" stroke="#666"/>
+<line x1="756" y1="458" x2="766" y2="458" stroke="#eada00" stroke-width="5"/>
+<line x1="767" y1="458" x2="777" y2="458" stroke="#111" stroke-width="5"/>
+<line x1="778" y1="458" x2="788" y2="458" stroke="#3be63c" stroke-width="5"/>
+<rect x="740" y="470" width="54" height="12" fill="#f4da00"/>
+<text x="767" y="481" font-family="DejaVu Sans, Arial, sans-serif" font-size="14" font-weight="bold" fill="#111" text-anchor="middle">CPI</text>
+<rect x="884" y="438" width="122" height="54" rx="28" fill="#d8d8d8" stroke="#777" stroke-width="3"/>
+<rect x="909" y="451" width="72" height="28" rx="12" fill="#4b4b4b"/>
+<text x="945" y="422" font-family="DejaVu Sans, Arial, sans-serif" font-size="13" font-weight="normal" fill="#e6eaee" text-anchor="middle">CS I/O</text>
+<text x="1028" y="492" font-family="DejaVu Sans, Arial, sans-serif" font-size="11" font-weight="normal" fill="#f2f2f7" text-anchor="middle">Made in USA</text>
+</g></svg>

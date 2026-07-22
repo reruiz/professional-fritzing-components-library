@@ -1,0 +1,16 @@
+element,x,y,width,height
+power_block,668,55,44,53
+power_pin_G_square,676,75,12,16
+power_pin_Vplus_square,692,75,12,16
+earth_lug,646,240,44,44
+act_led,715,251,14,14
+eject_button,774,248,20,20
+microsd_slot,744,292,47,12
+ethernet_port_outer,900,245,54,68
+ethernet_port_inner,911,258,32,46
+usb_slot,1031,355,32,10
+rs232_port_outer,740,406,54,68
+rs232_port_inner,751,419,32,46
+cpi_label,740,470,54,12
+csio_outer,884,438,122,54
+csio_inner,909,451,72,28

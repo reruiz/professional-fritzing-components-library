@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<module fritzingVersion="1.0.7" icon="Biblioteca_Profesional.png">
+  <title>Biblioteca Profesional</title>
+  <instances>
+    <instance moduleIdRef="battery-12V7Ah" path="">
+      <views>
+        <iconView layer="icon">
+          <geometry z="-1" x="-1" y="-1" />
+        </iconView>
+      </views>
+    </instance>
+    <instance moduleIdRef="battery-12V5Ah" path="">
+      <views>
+        <iconView layer="icon">
+          <geometry z="-1" x="-1" y="-1" />
+        </iconView>
+      </views>
+    </instance>
+    <instance moduleIdRef="Campbell_Scientific_CR1000X_6dc9dac43be9162d" path="">
+      <views>
+        <iconView layer="icon">
+          <geometry z="-1" x="-1" y="-1" />
+        </iconView>
+      </views>
+    </instance>
+    <instance moduleIdRef="METER_Group_TEROS_10_d88218f1ff0c1f7d" path="">
+      <views>
+        <iconView layer="icon">
+          <geometry z="-1" x="-1" y="-1" />
+        </iconView>
+      </views>
+    </instance>
+    <instance moduleIdRef="METER_Group_TEROS_11_650503b80685fa9f" path="">
+      <views>
+        <iconView layer="icon">
+          <geometry z="-1" x="-1" y="-1" />
+        </iconView>
+      </views>
+    </instance>
+  </instances>
+</module>

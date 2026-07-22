@@ -1,0 +1,12 @@
+{
+  "id": "identificador-unico",
+  "category": "sensors",
+  "manufacturer": "Fabricante",
+  "model": "Modelo",
+  "version": "1.0.0",
+  "status": "development",
+  "documentation_only": true,
+  "minimum_fritzing_version": "1.0.7",
+  "release_filename": "Fabricante_Modelo_v1.0.0.fzpz",
+  "pinmap": "docs/PinMap.csv"
+}

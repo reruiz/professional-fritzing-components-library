@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<module fritzingVersion="1.0.7" moduleId="battery-12V5Ah">
+  <version>1.0.3</version>
+  <author>Biblioteca Profesional Fritzing</author>
+  <title>Batería genérica 12 V 5 Ah</title>
+  <label>Batería 12 V 5 Ah</label>
+  <date>2026-07-20</date>
+  <description>Batería sellada de plomo-ácido genérica de 12 V y 5 Ah con terminal positivo y negativo.</description>
+  <tags>
+    <tag>batería</tag>
+    <tag>battery</tag>
+    <tag>power</tag>
+    <tag>SLA</tag>
+    <tag>12V</tag>
+    <tag>5Ah</tag>
+  </tags>
+  <properties>
+    <property name="family">Battery</property>
+    <property name="variant">Generic SLA 12 V 5 Ah</property>
+    <property name="package">Generic</property>
+    <property name="voltage">12 V</property>
+    <property name="capacity">5 Ah</property>
+  </properties>
+  <views>
+    <iconView>
+      <layers image="icon/battery-12V5Ah.svg">
+        <layer layerId="icon"/>
+      </layers>
+    </iconView>
+    <breadboardView>
+      <layers image="breadboard/battery-12V5Ah.svg">
+        <layer layerId="breadboard"/>
+      </layers>
+    </breadboardView>
+    <schematicView>
+      <layers image="schematic/battery-12V5Ah.svg">
+        <layer layerId="schematic"/>
+      </layers>
+    </schematicView>
+  </views>
+  <connectors>
+    <connector id="connector0" type="male" name="+">
+      <description>Terminal positivo de 12 V</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector0pin" terminalId="connector0terminal"/>
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector0pin" terminalId="connector0terminal"/>
+        </schematicView>
+      </views>
+    </connector>
+    <connector id="connector1" type="male" name="-">
+      <description>Terminal negativo / retorno</description>
+      <views>
+        <breadboardView>
+          <p layer="breadboard" svgId="connector1pin" terminalId="connector1terminal"/>
+        </breadboardView>
+        <schematicView>
+          <p layer="schematic" svgId="connector1pin" terminalId="connector1terminal"/>
+        </schematicView>
+      </views>
+    </connector>
+  </connectors>
+</module>

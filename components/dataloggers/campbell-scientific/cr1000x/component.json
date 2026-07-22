@@ -1,0 +1,12 @@
+{
+  "id": "cr1000x",
+  "category": "dataloggers",
+  "manufacturer": "Campbell Scientific",
+  "model": "CR1000X",
+  "version": "1.1.0",
+  "status": "stable",
+  "documentation_only": true,
+  "minimum_fritzing_version": "1.0.7",
+  "release_filename": "Campbell_Scientific_CR1000X_v1.1.0.fzpz",
+  "pinmap": "docs/CR1000X_PinMap.csv"
+}

@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="10in" height="12in" viewBox="0 0 1000 1200">
+<g id="schematic">
+<rect x="200" y="100" width="600" height="1050" rx="10" fill="#ffffff" stroke="#222222" stroke-width="4"/>
+<rect x="220" y="120" width="560" height="80" fill="#303238" stroke="#222222" stroke-width="2"/>
+<text x="500" y="152" font-family="Droid Sans,Arial,sans-serif" font-size="17" font-weight="bold" fill="#ffffff" text-anchor="middle">CAMPBELL SCIENTIFIC</text>
+<text x="500" y="181" font-family="Droid Sans,Arial,sans-serif" font-size="21" font-weight="bold" fill="#ffffff" text-anchor="middle">CR1000X DATALOGGER</text>
+<text x="500" y="225" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#333333" text-anchor="middle">Schematic connector map — terminals aligned to the Fritzing 0.1 in grid</text>
+<line id="connector0pin" x1="400" y1="60" x2="400" y2="100" stroke="#555555" stroke-width="3"/>
+<rect id="connector0terminal" x="398" y="58" width="4" height="4" fill="none" stroke="none"/>
+<text x="400" y="50" font-family="Droid Sans,Arial,sans-serif" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">POWER IN G</text>
+<line id="connector53pin" x1="500" y1="60" x2="500" y2="100" stroke="#555555" stroke-width="3"/>
+<rect id="connector53terminal" x="498" y="58" width="4" height="4" fill="none" stroke="none"/>
+<text x="500" y="50" font-family="Droid Sans,Arial,sans-serif" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">EARTH LUG</text>
+<line id="connector1pin" x1="600" y1="60" x2="600" y2="100" stroke="#555555" stroke-width="3"/>
+<rect id="connector1terminal" x="598" y="58" width="4" height="4" fill="none" stroke="none"/>
+<text x="600" y="50" font-family="Droid Sans,Arial,sans-serif" font-size="11" font-weight="bold" fill="#222222" text-anchor="middle">POWER IN V+</text>
+<text x="220" y="260" font-family="Droid Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#16718a" text-anchor="start">ANALOG / PULSE BANK A</text>
+<text x="780" y="260" font-family="Droid Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#16718a" text-anchor="end">ANALOG BANK B</text>
+<text x="220" y="830" font-family="Droid Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#a82a3d" text-anchor="start">POWER / CONTROL A</text>
+<text x="780" y="830" font-family="Droid Sans,Arial,sans-serif" font-size="12" font-weight="bold" fill="#a82a3d" text-anchor="end">CONTROL / COMMS B</text>
+<line id="connector2pin" x1="160" y1="280" x2="200" y2="280" stroke="#555555" stroke-width="3"/>
+<rect id="connector2terminal" x="158" y="278" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="284" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">1H</text>
+<line id="connector3pin" x1="160" y1="310" x2="200" y2="310" stroke="#555555" stroke-width="3"/>
+<rect id="connector3terminal" x="158" y="308" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="314" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">1L</text>
+<line id="connector4pin" x1="160" y1="340" x2="200" y2="340" stroke="#555555" stroke-width="3"/>
+<rect id="connector4terminal" x="158" y="338" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="344" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G A1</text>
+<line id="connector5pin" x1="160" y1="370" x2="200" y2="370" stroke="#555555" stroke-width="3"/>
+<rect id="connector5terminal" x="158" y="368" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="374" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">2H</text>
+<line id="connector6pin" x1="160" y1="400" x2="200" y2="400" stroke="#555555" stroke-width="3"/>
+<rect id="connector6terminal" x="158" y="398" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="404" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">2L</text>
+<line id="connector7pin" x1="160" y1="430" x2="200" y2="430" stroke="#555555" stroke-width="3"/>
+<rect id="connector7terminal" x="158" y="428" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="434" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G A2</text>
+<line id="connector8pin" x1="160" y1="460" x2="200" y2="460" stroke="#555555" stroke-width="3"/>
+<rect id="connector8terminal" x="158" y="458" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="464" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">VX1</text>
+<line id="connector9pin" x1="160" y1="490" x2="200" y2="490" stroke="#555555" stroke-width="3"/>
+<rect id="connector9terminal" x="158" y="488" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="494" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">VX2</text>
+<line id="connector10pin" x1="160" y1="520" x2="200" y2="520" stroke="#555555" stroke-width="3"/>
+<rect id="connector10terminal" x="158" y="518" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="524" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G VX12</text>
+<line id="connector11pin" x1="160" y1="550" x2="200" y2="550" stroke="#555555" stroke-width="3"/>
+<rect id="connector11terminal" x="158" y="548" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="554" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">3H</text>
+<line id="connector12pin" x1="160" y1="580" x2="200" y2="580" stroke="#555555" stroke-width="3"/>
+<rect id="connector12terminal" x="158" y="578" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="584" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">3L</text>
+<line id="connector13pin" x1="160" y1="610" x2="200" y2="610" stroke="#555555" stroke-width="3"/>
+<rect id="connector13terminal" x="158" y="608" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="614" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G A3</text>
+<line id="connector14pin" x1="160" y1="640" x2="200" y2="640" stroke="#555555" stroke-width="3"/>
+<rect id="connector14terminal" x="158" y="638" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="644" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">4H</text>
+<line id="connector15pin" x1="160" y1="670" x2="200" y2="670" stroke="#555555" stroke-width="3"/>
+<rect id="connector15terminal" x="158" y="668" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="674" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">4L</text>
+<line id="connector16pin" x1="160" y1="700" x2="200" y2="700" stroke="#555555" stroke-width="3"/>
+<rect id="connector16terminal" x="158" y="698" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="704" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G A4</text>
+<line id="connector17pin" x1="160" y1="730" x2="200" y2="730" stroke="#555555" stroke-width="3"/>
+<rect id="connector17terminal" x="158" y="728" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="734" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">P1</text>
+<line id="connector18pin" x1="160" y1="760" x2="200" y2="760" stroke="#555555" stroke-width="3"/>
+<rect id="connector18terminal" x="158" y="758" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="764" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">G P</text>
+<line id="connector19pin" x1="160" y1="790" x2="200" y2="790" stroke="#555555" stroke-width="3"/>
+<rect id="connector19terminal" x="158" y="788" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="794" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="start">P2</text>
+<line id="connector20pin" x1="800" y1="280" x2="840" y2="280" stroke="#555555" stroke-width="3"/>
+<rect id="connector20terminal" x="838" y="278" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="284" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">5H</text>
+<line id="connector21pin" x1="800" y1="310" x2="840" y2="310" stroke="#555555" stroke-width="3"/>
+<rect id="connector21terminal" x="838" y="308" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="314" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">5L</text>
+<line id="connector22pin" x1="800" y1="340" x2="840" y2="340" stroke="#555555" stroke-width="3"/>
+<rect id="connector22terminal" x="838" y="338" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="344" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">G A5</text>
+<line id="connector23pin" x1="800" y1="370" x2="840" y2="370" stroke="#555555" stroke-width="3"/>
+<rect id="connector23terminal" x="838" y="368" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="374" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">6H</text>
+<line id="connector24pin" x1="800" y1="400" x2="840" y2="400" stroke="#555555" stroke-width="3"/>
+<rect id="connector24terminal" x="838" y="398" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="404" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">6L</text>
+<line id="connector25pin" x1="800" y1="430" x2="840" y2="430" stroke="#555555" stroke-width="3"/>
+<rect id="connector25terminal" x="838" y="428" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="434" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">G A6</text>
+<line id="connector26pin" x1="800" y1="460" x2="840" y2="460" stroke="#555555" stroke-width="3"/>
+<rect id="connector26terminal" x="838" y="458" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="464" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">VX3</text>
+<line id="connector27pin" x1="800" y1="490" x2="840" y2="490" stroke="#555555" stroke-width="3"/>
+<rect id="connector27terminal" x="838" y="488" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="494" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">VX4</text>
+<line id="connector28pin" x1="800" y1="520" x2="840" y2="520" stroke="#555555" stroke-width="3"/>
+<rect id="connector28terminal" x="838" y="518" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="524" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">G VX34</text>
+<line id="connector29pin" x1="800" y1="550" x2="840" y2="550" stroke="#555555" stroke-width="3"/>
+<rect id="connector29terminal" x="838" y="548" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="554" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">7H</text>
+<line id="connector30pin" x1="800" y1="580" x2="840" y2="580" stroke="#555555" stroke-width="3"/>
+<rect id="connector30terminal" x="838" y="578" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="584" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">7L</text>
+<line id="connector31pin" x1="800" y1="610" x2="840" y2="610" stroke="#555555" stroke-width="3"/>
+<rect id="connector31terminal" x="838" y="608" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="614" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">G A7</text>
+<line id="connector32pin" x1="800" y1="640" x2="840" y2="640" stroke="#555555" stroke-width="3"/>
+<rect id="connector32terminal" x="838" y="638" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="644" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">8H</text>
+<line id="connector33pin" x1="800" y1="670" x2="840" y2="670" stroke="#555555" stroke-width="3"/>
+<rect id="connector33terminal" x="838" y="668" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="674" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">8L</text>
+<line id="connector34pin" x1="800" y1="700" x2="840" y2="700" stroke="#555555" stroke-width="3"/>
+<rect id="connector34terminal" x="838" y="698" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="704" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#174d5a" text-anchor="end">G A8</text>
+<line id="connector35pin" x1="160" y1="850" x2="200" y2="850" stroke="#555555" stroke-width="3"/>
+<rect id="connector35terminal" x="158" y="848" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="854" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">5V</text>
+<line id="connector36pin" x1="160" y1="880" x2="200" y2="880" stroke="#555555" stroke-width="3"/>
+<rect id="connector36terminal" x="158" y="878" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="884" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">G 5V</text>
+<line id="connector37pin" x1="160" y1="910" x2="200" y2="910" stroke="#555555" stroke-width="3"/>
+<rect id="connector37terminal" x="158" y="908" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="914" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">SW12-1</text>
+<line id="connector38pin" x1="160" y1="940" x2="200" y2="940" stroke="#555555" stroke-width="3"/>
+<rect id="connector38terminal" x="158" y="938" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="944" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">SW12-2</text>
+<line id="connector39pin" x1="160" y1="970" x2="200" y2="970" stroke="#555555" stroke-width="3"/>
+<rect id="connector39terminal" x="158" y="968" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="974" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">12V</text>
+<line id="connector40pin" x1="160" y1="1000" x2="200" y2="1000" stroke="#555555" stroke-width="3"/>
+<rect id="connector40terminal" x="158" y="998" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="1004" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">G 12V</text>
+<line id="connector41pin" x1="160" y1="1030" x2="200" y2="1030" stroke="#555555" stroke-width="3"/>
+<rect id="connector41terminal" x="158" y="1028" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="1034" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">C1</text>
+<line id="connector42pin" x1="160" y1="1060" x2="200" y2="1060" stroke="#555555" stroke-width="3"/>
+<rect id="connector42terminal" x="158" y="1058" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="1064" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">C2</text>
+<line id="connector43pin" x1="160" y1="1090" x2="200" y2="1090" stroke="#555555" stroke-width="3"/>
+<rect id="connector43terminal" x="158" y="1088" width="4" height="4" fill="none" stroke="none"/>
+<text x="210" y="1094" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="start">C3</text>
+<line id="connector44pin" x1="800" y1="850" x2="840" y2="850" stroke="#555555" stroke-width="3"/>
+<rect id="connector44terminal" x="838" y="848" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="854" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">C4</text>
+<line id="connector45pin" x1="800" y1="880" x2="840" y2="880" stroke="#555555" stroke-width="3"/>
+<rect id="connector45terminal" x="838" y="878" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="884" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">G C14</text>
+<line id="connector46pin" x1="800" y1="910" x2="840" y2="910" stroke="#555555" stroke-width="3"/>
+<rect id="connector46terminal" x="838" y="908" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="914" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">C5</text>
+<line id="connector47pin" x1="800" y1="940" x2="840" y2="940" stroke="#555555" stroke-width="3"/>
+<rect id="connector47terminal" x="838" y="938" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="944" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">C6</text>
+<line id="connector48pin" x1="800" y1="970" x2="840" y2="970" stroke="#555555" stroke-width="3"/>
+<rect id="connector48terminal" x="838" y="968" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="974" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">RG1</text>
+<line id="connector49pin" x1="800" y1="1000" x2="840" y2="1000" stroke="#555555" stroke-width="3"/>
+<rect id="connector49terminal" x="838" y="998" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="1004" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">C7</text>
+<line id="connector50pin" x1="800" y1="1030" x2="840" y2="1030" stroke="#555555" stroke-width="3"/>
+<rect id="connector50terminal" x="838" y="1028" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="1034" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">C8</text>
+<line id="connector51pin" x1="800" y1="1060" x2="840" y2="1060" stroke="#555555" stroke-width="3"/>
+<rect id="connector51terminal" x="838" y="1058" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="1064" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">RG2</text>
+<line id="connector52pin" x1="800" y1="1090" x2="840" y2="1090" stroke="#555555" stroke-width="3"/>
+<rect id="connector52terminal" x="838" y="1088" width="4" height="4" fill="none" stroke="none"/>
+<text x="790" y="1094" font-family="Droid Sans,Arial,sans-serif" font-size="11" fill="#7d1d2c" text-anchor="end">G C58</text>
+<text x="500" y="1120" font-family="Droid Sans,Arial,sans-serif" font-size="10" fill="#555555" text-anchor="middle">G terminals are internally common on the physical logger.</text>
+<text x="500" y="1140" font-family="Droid Sans,Arial,sans-serif" font-size="10" fill="#555555" text-anchor="middle">RG1 and RG2 are resistive-ground terminals; EARTH LUG is represented as a separate chassis/earth point.</text>
+</g>
+</svg>

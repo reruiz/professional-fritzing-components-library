@@ -1,0 +1,34 @@
+{
+  "name": "Biblioteca Profesional",
+  "slug": "Biblioteca_Profesional",
+  "version": "1.1.0",
+  "fritzing_version": "1.0.7",
+  "icon": "assets/icons/Biblioteca_Profesional.png",
+  "components": [
+ 	  {
+	  "id": "battery-12V7Ah",
+	  "path": "components/accessories/batteries/battery-12V7Ah",
+      "enabled": true
+    },
+ 	  {
+	  "id": "battery-12V5Ah",
+	  "path": "components/accessories/batteries/battery-12V5Ah",
+      "enabled": true
+    },
+    {
+      "id": "cr1000x",
+      "path": "components/dataloggers/campbell-scientific/cr1000x",
+      "enabled": true
+    },
+	  {
+	  "id": "teros10",
+	  "path": "components/sensors/meter-group/teros10",
+      "enabled": true
+    },
+	  {
+	  "id": "teros11",
+	  "path": "components/sensors/meter-group/teros11",
+      "enabled": true
+    }
+  ]
+}

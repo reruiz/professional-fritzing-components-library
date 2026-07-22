@@ -1,0 +1,33 @@
+{
+  "id": "battery-12V7Ah",
+  "category": "power",
+  "manufacturer": "Genérico",
+  "model": "Batería sellada 12 V 7 Ah",
+  "version": "1.0.1",
+  "status": "stable",
+  "documentation_only": true,
+  "minimum_fritzing_version": "1.0.7",
+  "release_filename": "Bateria_12V_7Ah_v1.0.1.fzpz",
+  "title": "Batería genérica 12 V 7 Ah",
+  "slug": "battery-12V7Ah",
+  "description": "Batería sellada de plomo-ácido genérica de 12 V y 7 Ah para documentación de conexiones en Fritzing.",
+  "author": "Biblioteca Profesional Fritzing",
+  "fzp": "source/part.battery-12V7Ah.fzp",
+  "views": {
+    "breadboard": "source/svg.breadboard.battery-12V7Ah.svg",
+    "schematic": "source/svg.schematic.battery-12V7Ah.svg",
+    "icon": "source/svg.icon.battery-12V7Ah.svg"
+  },
+  "connectors": [
+    {
+      "id": "connector0",
+      "name": "+",
+      "description": "Terminal positivo de 12 V"
+    },
+    {
+      "id": "connector1",
+      "name": "-",
+      "description": "Terminal negativo / retorno"
+    }
+  ]
+}

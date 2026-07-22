@@ -1,0 +1,12 @@
+Batería 12 V 7 Ah - componente corregido v3
+=============================================
+
+OK: ID battery-12V7Ah.
+OK: manufacturer = Genérico.
+OK: model = Batería sellada 12 V 7 Ah.
+OK: release_filename presente.
+OK: minimum_fritzing_version = 1.0.7.
+OK: documentation_only = true.
+OK: exactamente un source/part.*.fzp.
+OK: FZP y SVG son XML válidos.
+OK: 2 conectores verificados.
